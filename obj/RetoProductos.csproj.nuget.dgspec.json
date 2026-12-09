@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj": {}
+    "D:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj": {}
   },
   "projects": {
-    "d:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj": {
+    "D:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj",
+        "projectUniqueName": "D:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj",
         "projectName": "RetoProductos",
-        "projectPath": "d:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj",
+        "projectPath": "D:\\CristianGilGz\\Alex\\reto-version-a-net8\\RetoProductos.csproj",
         "packagesPath": "C:\\Users\\S2-PC00\\.nuget\\packages\\",
-        "outputPath": "d:\\CristianGilGz\\Alex\\reto-version-a-net8\\obj\\",
+        "outputPath": "D:\\CristianGilGz\\Alex\\reto-version-a-net8\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
